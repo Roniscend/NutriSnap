@@ -109,6 +109,4 @@ Then build and run from Android Studio, or with `android run` on a connected dev
 - All numbers shown in the UI (calories, macros, meals, suggestions) are sample data. Calorie figures from any future model would be estimates, not medical or dietary advice.
 - The code has not yet been compiled against a specific Compose BOM version, so you may need to adjust dependency versions or minor API usage.
 
-## License
 
-Add a license of your choice (for example MIT or Apache-2.0).
